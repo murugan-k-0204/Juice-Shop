@@ -1,0 +1,7 @@
+# Partner portal config (backup) - FAKE DEMO DATA
+db.host=legacy-db01.corp.invalid
+db.port=5432
+db.user=portal_svc
+db.password=DEMO-NotARealPassword-2019
+sso.enabled=false
+admin.panel=/staging/
